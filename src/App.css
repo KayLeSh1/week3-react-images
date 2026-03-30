@@ -1,0 +1,67 @@
+/*
+    Name: K'Yanna Washington
+    Date: March 29, 2026
+    Assignment: React Image Component (Outer Banks)
+
+    Purpose:
+    This file styles the React application.
+    It controls the page colors, spacing, card layout, and image sizes
+    so the final output looks clean and organized.
+*/
+
+body { /* Styles the entire webpage background and default text settings */
+  margin: 0; /* Removes default browser margin */
+  font-family: Arial, Helvetica, sans-serif; /* Sets the font style for the page */
+  background-color: #0b1020; /* Sets a dark navy background color */
+  color: white; /* Sets the default text color to white */
+}
+
+.app-container { /* Styles the main container holding all page content */
+  text-align: center; /* Centers text inside the main container */
+  padding: 30px; /* Adds space inside the container */
+}
+
+h1 { /* Styles the main heading */
+  margin-bottom: 10px; /* Adds space below the heading */
+  font-size: 52px; /* Makes the title large and easy to read */
+}
+
+.intro-text { /* Styles the short description below the heading */
+  margin-bottom: 30px; /* Adds space below the description text */
+  font-size: 18px; /* Sets the size of the paragraph text */
+}
+
+.image-grid { /* Styles the container that holds all image cards */
+  display: flex; /* Uses flexbox layout for card arrangement */
+  flex-wrap: wrap; /* Allows cards to move to the next row when needed */
+  justify-content: center; /* Centers the cards horizontally */
+  gap: 25px; /* Adds even spacing between cards */
+
+  /* Control Structure Purpose:
+     This flexbox layout controls how the image cards are arranged on the page.
+     It helps keep the layout responsive and organized. */
+}
+
+.card { /* Styles each individual image card */
+  background-color: #11182d; /* Sets the card background color */
+  border: 2px solid #2a3558; /* Adds a border around each card */
+  border-radius: 12px; /* Rounds the corners of the card */
+  padding: 15px; /* Adds space inside each card */
+  width: 250px; /* Sets a consistent card width */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* Adds a soft shadow for visual depth */
+}
+
+.character-image { /* Styles each image shown inside the reusable component */
+  width: 220px; /* Sets all images to the same width */
+  height: 320px; /* Sets all images to the same height */
+  object-fit: cover; /* Crops images neatly so they fit the set size */
+  display: block; /* Makes the image behave like a block element */
+  margin: 0 auto 12px auto; /* Centers the image and adds space below it */
+  border-radius: 8px; /* Slightly rounds the corners of the image */
+}
+
+.card p { /* Styles the caption text under each image */
+  margin: 0; /* Removes default paragraph margin */
+  font-size: 18px; /* Sets the caption text size */
+  font-weight: bold; /* Makes the caption bold */
+}
